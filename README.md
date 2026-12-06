@@ -5,7 +5,7 @@
 RadiaX combines custom X-ray hardware, embedded computing, FPGA acceleration, a custom X-ray detector, and modular precision mechanics into a research-oriented CT platform.
 
 <p align="center">
-<img src="pictures/radiax.png"
+<img src="pictures/"
      width="100%"
      style="height: 500px; object-fit: fill;">
 </p>
