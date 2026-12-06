@@ -5,14 +5,13 @@
 RadiaX combines custom X-ray hardware, embedded computing, FPGA acceleration, a custom X-ray detector, and modular precision mechanics into a research-oriented CT platform.
 
 <p align="center">
-<img src="pictures/"
+<img src="pictures/radiax.png"
      width="100%"
      style="height: 500px; object-fit: fill;">
 </p>
 
 > **Built fully from scratch.** 
 
-RadiaX is a **Hack Club Stardance project**, developed as an open-source engineering project.
 
 ### The includet Files are not cleaned up or finished
 
